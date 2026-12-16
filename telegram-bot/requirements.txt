@@ -1,0 +1,15 @@
+fragment-api-py>=13,<14
+python-telegram-bot>=21,<23
+requests>=2.31
+yt-dlp[default]>=2026.8.19
+yt-dlp-ejs>=0.8.0
+tinytag>=2.0.0
+Pillow>=10.0.0
+fonttools>=4.0.0
+nudenet>=3.4.2,<4
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+pyrogrammod>=2.1.2
+py-tgcalls[pyrogram]>=3.0.0
+# TgCrypto قد يفشل بناؤها داخل حاويات Python 3.13؛ Pyrogram يعمل بدونها.
+TgCrypto>=1.2.5; python_version < "3.13"

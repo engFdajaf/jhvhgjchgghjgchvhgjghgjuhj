@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.bot.lock
+bot_state.json
+bot_state.json.tmp
+cookies.txt
+cookies_master.txt
+fragment_cookies.json
+.cookie_upload_*.tmp
+*.session
+*.session-journal
+channel_backups/

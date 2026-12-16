@@ -1,0 +1,2841 @@
+[
+  {
+    "english": "Afghanistan",
+    "code": "AF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/af.png",
+    "arabic": "أفغانستان",
+    "aliases": [
+      "AF",
+      "Afghanistan",
+      "أفغانستان",
+      "افغانستان"
+    ]
+  },
+  {
+    "english": "Albania",
+    "code": "AL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/al.png",
+    "arabic": "ألبانيا",
+    "aliases": [
+      "AL",
+      "Albania",
+      "ألبانيا",
+      "البانيا"
+    ]
+  },
+  {
+    "english": "Algeria",
+    "code": "DZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/dz.png",
+    "arabic": "الجزائر",
+    "aliases": [
+      "Algeria",
+      "DZ",
+      "الجزائر"
+    ]
+  },
+  {
+    "english": "American Samoa",
+    "code": "AS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/as.png",
+    "arabic": "ساموا الأمريكية",
+    "aliases": [
+      "AS",
+      "American Samoa",
+      "ساموا الأمريكية"
+    ]
+  },
+  {
+    "english": "Andorra",
+    "code": "AD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ad.png",
+    "arabic": "أندورا",
+    "aliases": [
+      "AD",
+      "Andorra",
+      "أندورا"
+    ]
+  },
+  {
+    "english": "Angola",
+    "code": "AO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ao.png",
+    "arabic": "أنغولا",
+    "aliases": [
+      "AO",
+      "Angola",
+      "أنغولا"
+    ]
+  },
+  {
+    "english": "Anguilla",
+    "code": "AI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ai.png",
+    "arabic": "أنغويلا",
+    "aliases": [
+      "AI",
+      "Anguilla",
+      "أنغويلا"
+    ]
+  },
+  {
+    "english": "Antarctica",
+    "code": "AQ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/aq.png",
+    "arabic": "أنتاركتيكا",
+    "aliases": [
+      "AQ",
+      "Antarctica",
+      "أنتاركتيكا"
+    ]
+  },
+  {
+    "english": "Antigua and Barbuda",
+    "code": "AG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ag.png",
+    "arabic": "أنتيغوا وبربودا",
+    "aliases": [
+      "AG",
+      "Antigua and Barbuda",
+      "أنتيغوا وبربودا"
+    ]
+  },
+  {
+    "english": "Argentina",
+    "code": "AR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ar.png",
+    "arabic": "الأرجنتين",
+    "aliases": [
+      "AR",
+      "Argentina",
+      "الأرجنتين",
+      "الارجنتين"
+    ]
+  },
+  {
+    "english": "Armenia",
+    "code": "AM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/am.png",
+    "arabic": "أرمينيا",
+    "aliases": [
+      "AM",
+      "Armenia",
+      "أرمينيا",
+      "ارمينيا"
+    ]
+  },
+  {
+    "english": "Aruba",
+    "code": "AW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/aw.png",
+    "arabic": "أروبا",
+    "aliases": [
+      "AW",
+      "Aruba",
+      "أروبا"
+    ]
+  },
+  {
+    "english": "Australia",
+    "code": "AU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/au.png",
+    "arabic": "أستراليا",
+    "aliases": [
+      "AU",
+      "Australia",
+      "أستراليا",
+      "استراليا"
+    ]
+  },
+  {
+    "english": "Austria",
+    "code": "AT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/at.png",
+    "arabic": "النمسا",
+    "aliases": [
+      "AT",
+      "Austria",
+      "النمسا"
+    ]
+  },
+  {
+    "english": "Azerbaijan",
+    "code": "AZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/az.png",
+    "arabic": "أذربيجان",
+    "aliases": [
+      "AZ",
+      "Azerbaijan",
+      "أذربيجان",
+      "اذربيجان"
+    ]
+  },
+  {
+    "english": "Bahamas",
+    "code": "BS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bs.png",
+    "arabic": "جزر البهاما",
+    "aliases": [
+      "BS",
+      "Bahamas",
+      "جزر البهاما"
+    ]
+  },
+  {
+    "english": "Bahrain",
+    "code": "BH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bh.png",
+    "arabic": "البحرين",
+    "aliases": [
+      "BH",
+      "Bahrain",
+      "البحرين"
+    ]
+  },
+  {
+    "english": "Bangladesh",
+    "code": "BD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bd.png",
+    "arabic": "بنغلاديش",
+    "aliases": [
+      "BD",
+      "Bangladesh",
+      "بنغلاديش"
+    ]
+  },
+  {
+    "english": "Barbados",
+    "code": "BB",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bb.png",
+    "arabic": "بربادوس",
+    "aliases": [
+      "BB",
+      "Barbados",
+      "بربادوس"
+    ]
+  },
+  {
+    "english": "Belarus",
+    "code": "BY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/by.png",
+    "arabic": "بيلاروس",
+    "aliases": [
+      "BY",
+      "Belarus",
+      "بيلاروس"
+    ]
+  },
+  {
+    "english": "Belgium",
+    "code": "BE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/be.png",
+    "arabic": "بلجيكا",
+    "aliases": [
+      "BE",
+      "Belgium",
+      "بلجيكا"
+    ]
+  },
+  {
+    "english": "Belize",
+    "code": "BZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bz.png",
+    "arabic": "بليز",
+    "aliases": [
+      "BZ",
+      "Belize",
+      "بليز"
+    ]
+  },
+  {
+    "english": "Benin",
+    "code": "BJ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bj.png",
+    "arabic": "بنين",
+    "aliases": [
+      "BJ",
+      "Benin",
+      "بنين"
+    ]
+  },
+  {
+    "english": "Bermuda",
+    "code": "BM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bm.png",
+    "arabic": "برمودا",
+    "aliases": [
+      "BM",
+      "Bermuda",
+      "برمودا"
+    ]
+  },
+  {
+    "english": "Bhutan",
+    "code": "BT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bt.png",
+    "arabic": "بوتان",
+    "aliases": [
+      "BT",
+      "Bhutan",
+      "بوتان"
+    ]
+  },
+  {
+    "english": "Bolivia, Plurinational State of",
+    "code": "BO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bo.png",
+    "arabic": "بوليفيا",
+    "aliases": [
+      "BO",
+      "Bolivia, Plurinational State of",
+      "بوليفيا"
+    ]
+  },
+  {
+    "english": "Bonaire, Sint Eustatius and Saba",
+    "code": "BQ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bq.png",
+    "arabic": "هولندا الكاريبية",
+    "aliases": [
+      "BQ",
+      "Bonaire, Sint Eustatius and Saba",
+      "هولندا الكاريبية"
+    ]
+  },
+  {
+    "english": "Bosnia and Herzegovina",
+    "code": "BA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ba.png",
+    "arabic": "البوسنة والهرسك",
+    "aliases": [
+      "BA",
+      "Bosnia and Herzegovina",
+      "البوسنة والهرسك"
+    ]
+  },
+  {
+    "english": "Botswana",
+    "code": "BW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bw.png",
+    "arabic": "بوتسوانا",
+    "aliases": [
+      "BW",
+      "Botswana",
+      "بوتسوانا"
+    ]
+  },
+  {
+    "english": "Bouvet Island",
+    "code": "BV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bv.png",
+    "arabic": "جزيرة بوفيه",
+    "aliases": [
+      "BV",
+      "Bouvet Island",
+      "جزيرة بوفيه"
+    ]
+  },
+  {
+    "english": "Brazil",
+    "code": "BR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/br.png",
+    "arabic": "البرازيل",
+    "aliases": [
+      "BR",
+      "Brazil",
+      "البرازيل"
+    ]
+  },
+  {
+    "english": "British Indian Ocean Territory",
+    "code": "IO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/io.png",
+    "arabic": "الإقليم البريطاني في المحيط الهندي",
+    "aliases": [
+      "British Indian Ocean Territory",
+      "IO",
+      "الإقليم البريطاني في المحيط الهندي"
+    ]
+  },
+  {
+    "english": "Brunei Darussalam",
+    "code": "BN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bn.png",
+    "arabic": "بروناي",
+    "aliases": [
+      "BN",
+      "Brunei Darussalam",
+      "بروناي"
+    ]
+  },
+  {
+    "english": "Bulgaria",
+    "code": "BG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bg.png",
+    "arabic": "بلغاريا",
+    "aliases": [
+      "BG",
+      "Bulgaria",
+      "بلغاريا"
+    ]
+  },
+  {
+    "english": "Burkina Faso",
+    "code": "BF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bf.png",
+    "arabic": "بوركينا فاسو",
+    "aliases": [
+      "BF",
+      "Burkina Faso",
+      "بوركينا فاسو"
+    ]
+  },
+  {
+    "english": "Burundi",
+    "code": "BI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bi.png",
+    "arabic": "بوروندي",
+    "aliases": [
+      "BI",
+      "Burundi",
+      "بوروندي"
+    ]
+  },
+  {
+    "english": "Cabo Verde",
+    "code": "CV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cv.png",
+    "arabic": "الرأس الأخضر",
+    "aliases": [
+      "CV",
+      "Cabo Verde",
+      "الرأس الأخضر"
+    ]
+  },
+  {
+    "english": "Cambodia",
+    "code": "KH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kh.png",
+    "arabic": "كمبوديا",
+    "aliases": [
+      "Cambodia",
+      "KH",
+      "كمبوديا"
+    ]
+  },
+  {
+    "english": "Cameroon",
+    "code": "CM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cm.png",
+    "arabic": "الكاميرون",
+    "aliases": [
+      "CM",
+      "Cameroon",
+      "الكاميرون"
+    ]
+  },
+  {
+    "english": "Canada",
+    "code": "CA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ca.png",
+    "arabic": "كندا",
+    "aliases": [
+      "CA",
+      "Canada",
+      "كندا"
+    ]
+  },
+  {
+    "english": "Cayman Islands",
+    "code": "KY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ky.png",
+    "arabic": "جزر كايمان",
+    "aliases": [
+      "Cayman Islands",
+      "KY",
+      "جزر كايمان"
+    ]
+  },
+  {
+    "english": "Central African Republic",
+    "code": "CF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cf.png",
+    "arabic": "جمهورية أفريقيا الوسطى",
+    "aliases": [
+      "CF",
+      "Central African Republic",
+      "جمهورية أفريقيا الوسطى"
+    ]
+  },
+  {
+    "english": "Chad",
+    "code": "TD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/td.png",
+    "arabic": "تشاد",
+    "aliases": [
+      "Chad",
+      "TD",
+      "تشاد"
+    ]
+  },
+  {
+    "english": "Chile",
+    "code": "CL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cl.png",
+    "arabic": "تشيلي",
+    "aliases": [
+      "CL",
+      "Chile",
+      "تشيلي"
+    ]
+  },
+  {
+    "english": "China",
+    "code": "CN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cn.png",
+    "arabic": "الصين",
+    "aliases": [
+      "CN",
+      "China",
+      "الصين"
+    ]
+  },
+  {
+    "english": "Christmas Island",
+    "code": "CX",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cx.png",
+    "arabic": "جزيرة كريسماس",
+    "aliases": [
+      "CX",
+      "Christmas Island",
+      "جزيرة كريسماس"
+    ]
+  },
+  {
+    "english": "Cocos (Keeling) Islands",
+    "code": "CC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cc.png",
+    "arabic": "جزر كوكوس (كيلينغ)",
+    "aliases": [
+      "CC",
+      "Cocos (Keeling) Islands",
+      "جزر كوكوس (كيلينغ)"
+    ]
+  },
+  {
+    "english": "Colombia",
+    "code": "CO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/co.png",
+    "arabic": "كولومبيا",
+    "aliases": [
+      "CO",
+      "Colombia",
+      "كولومبيا"
+    ]
+  },
+  {
+    "english": "Comoros",
+    "code": "KM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/km.png",
+    "arabic": "جزر القمر",
+    "aliases": [
+      "Comoros",
+      "KM",
+      "جزر القمر"
+    ]
+  },
+  {
+    "english": "Congo",
+    "code": "CG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cg.png",
+    "arabic": "الكونغو - برازافيل",
+    "aliases": [
+      "CG",
+      "Congo",
+      "الكونغو",
+      "الكونغو - برازافيل"
+    ]
+  },
+  {
+    "english": "Congo, The Democratic Republic of the",
+    "code": "CD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cd.png",
+    "arabic": "الكونغو - كينشاسا",
+    "aliases": [
+      "CD",
+      "Congo, The Democratic Republic of the",
+      "الكونغو - كينشاسا",
+      "الكونغو الديمقراطية"
+    ]
+  },
+  {
+    "english": "Cook Islands",
+    "code": "CK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ck.png",
+    "arabic": "جزر كوك",
+    "aliases": [
+      "CK",
+      "Cook Islands",
+      "جزر كوك"
+    ]
+  },
+  {
+    "english": "Costa Rica",
+    "code": "CR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cr.png",
+    "arabic": "كوستاريكا",
+    "aliases": [
+      "CR",
+      "Costa Rica",
+      "كوستاريكا"
+    ]
+  },
+  {
+    "english": "Croatia",
+    "code": "HR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/hr.png",
+    "arabic": "كرواتيا",
+    "aliases": [
+      "Croatia",
+      "HR",
+      "كرواتيا"
+    ]
+  },
+  {
+    "english": "Cuba",
+    "code": "CU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cu.png",
+    "arabic": "كوبا",
+    "aliases": [
+      "CU",
+      "Cuba",
+      "كوبا"
+    ]
+  },
+  {
+    "english": "Curaçao",
+    "code": "CW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cw.png",
+    "arabic": "كوراساو",
+    "aliases": [
+      "CW",
+      "Curaçao",
+      "كوراساو"
+    ]
+  },
+  {
+    "english": "Cyprus",
+    "code": "CY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cy.png",
+    "arabic": "قبرص",
+    "aliases": [
+      "CY",
+      "Cyprus",
+      "قبرص"
+    ]
+  },
+  {
+    "english": "Czechia",
+    "code": "CZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/cz.png",
+    "arabic": "التشيك",
+    "aliases": [
+      "CZ",
+      "Czechia",
+      "التشيك"
+    ]
+  },
+  {
+    "english": "Côte d'Ivoire",
+    "code": "CI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ci.png",
+    "arabic": "ساحل العاج",
+    "aliases": [
+      "CI",
+      "Côte d'Ivoire",
+      "ساحل العاج",
+      "كوت ديفوار"
+    ]
+  },
+  {
+    "english": "Denmark",
+    "code": "DK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/dk.png",
+    "arabic": "الدانمرك",
+    "aliases": [
+      "DK",
+      "Denmark",
+      "الدانمرك",
+      "الدنمارك"
+    ]
+  },
+  {
+    "english": "Djibouti",
+    "code": "DJ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/dj.png",
+    "arabic": "جيبوتي",
+    "aliases": [
+      "DJ",
+      "Djibouti",
+      "جيبوتي"
+    ]
+  },
+  {
+    "english": "Dominica",
+    "code": "DM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/dm.png",
+    "arabic": "دومينيكا",
+    "aliases": [
+      "DM",
+      "Dominica",
+      "دومينيكا"
+    ]
+  },
+  {
+    "english": "Dominican Republic",
+    "code": "DO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/do.png",
+    "arabic": "جمهورية الدومينيكان",
+    "aliases": [
+      "DO",
+      "Dominican Republic",
+      "جمهورية الدومينيكان"
+    ]
+  },
+  {
+    "english": "Ecuador",
+    "code": "EC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ec.png",
+    "arabic": "الإكوادور",
+    "aliases": [
+      "EC",
+      "Ecuador",
+      "الإكوادور"
+    ]
+  },
+  {
+    "english": "Egypt",
+    "code": "EG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/eg.png",
+    "arabic": "مصر",
+    "aliases": [
+      "EG",
+      "Egypt",
+      "مصر"
+    ]
+  },
+  {
+    "english": "El Salvador",
+    "code": "SV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sv.png",
+    "arabic": "السلفادور",
+    "aliases": [
+      "El Salvador",
+      "SV",
+      "السلفادور"
+    ]
+  },
+  {
+    "english": "England",
+    "code": "GB-ENG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gb-eng.png",
+    "arabic": "المملكة المتحدة",
+    "aliases": [
+      "England",
+      "GB-ENG",
+      "إنجلترا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "بريطانيا"
+    ]
+  },
+  {
+    "english": "Equatorial Guinea",
+    "code": "GQ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gq.png",
+    "arabic": "غينيا الاستوائية",
+    "aliases": [
+      "Equatorial Guinea",
+      "GQ",
+      "غينيا الاستوائية"
+    ]
+  },
+  {
+    "english": "Eritrea",
+    "code": "ER",
+    "flag_url": "https://flags.restcountries.com/v5/w640/er.png",
+    "arabic": "إريتريا",
+    "aliases": [
+      "ER",
+      "Eritrea",
+      "إريتريا"
+    ]
+  },
+  {
+    "english": "Estonia",
+    "code": "EE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ee.png",
+    "arabic": "إستونيا",
+    "aliases": [
+      "EE",
+      "Estonia",
+      "إستونيا"
+    ]
+  },
+  {
+    "english": "Eswatini",
+    "code": "SZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sz.png",
+    "arabic": "إسواتيني",
+    "aliases": [
+      "Eswatini",
+      "SZ",
+      "إسواتيني"
+    ]
+  },
+  {
+    "english": "Ethiopia",
+    "code": "ET",
+    "flag_url": "https://flags.restcountries.com/v5/w640/et.png",
+    "arabic": "إثيوبيا",
+    "aliases": [
+      "ET",
+      "Ethiopia",
+      "إثيوبيا",
+      "اثيوبيا"
+    ]
+  },
+  {
+    "english": "Falkland Islands (Malvinas)",
+    "code": "FK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fk.png",
+    "arabic": "جزر فوكلاند",
+    "aliases": [
+      "FK",
+      "Falkland Islands (Malvinas)",
+      "جزر فوكلاند"
+    ]
+  },
+  {
+    "english": "Faroe Islands",
+    "code": "FO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fo.png",
+    "arabic": "جزر فارو",
+    "aliases": [
+      "FO",
+      "Faroe Islands",
+      "جزر فارو"
+    ]
+  },
+  {
+    "english": "Fiji",
+    "code": "FJ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fj.png",
+    "arabic": "فيجي",
+    "aliases": [
+      "FJ",
+      "Fiji",
+      "فيجي"
+    ]
+  },
+  {
+    "english": "Finland",
+    "code": "FI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fi.png",
+    "arabic": "فنلندا",
+    "aliases": [
+      "FI",
+      "Finland",
+      "فنلندا"
+    ]
+  },
+  {
+    "english": "France",
+    "code": "FR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fr.png",
+    "arabic": "فرنسا",
+    "aliases": [
+      "FR",
+      "France",
+      "فرنسا"
+    ]
+  },
+  {
+    "english": "French Guiana",
+    "code": "GF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gf.png",
+    "arabic": "غويانا الفرنسية",
+    "aliases": [
+      "French Guiana",
+      "GF",
+      "غويانا الفرنسية"
+    ]
+  },
+  {
+    "english": "French Polynesia",
+    "code": "PF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pf.png",
+    "arabic": "بولينيزيا الفرنسية",
+    "aliases": [
+      "French Polynesia",
+      "PF",
+      "بولينيزيا الفرنسية"
+    ]
+  },
+  {
+    "english": "French Southern Territories",
+    "code": "TF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tf.png",
+    "arabic": "الأقاليم الجنوبية الفرنسية",
+    "aliases": [
+      "French Southern Territories",
+      "TF",
+      "الأقاليم الجنوبية الفرنسية"
+    ]
+  },
+  {
+    "english": "Gabon",
+    "code": "GA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ga.png",
+    "arabic": "الغابون",
+    "aliases": [
+      "GA",
+      "Gabon",
+      "الغابون"
+    ]
+  },
+  {
+    "english": "Gambia",
+    "code": "GM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gm.png",
+    "arabic": "غامبيا",
+    "aliases": [
+      "GM",
+      "Gambia",
+      "غامبيا"
+    ]
+  },
+  {
+    "english": "Georgia",
+    "code": "GE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ge.png",
+    "arabic": "جورجيا",
+    "aliases": [
+      "GE",
+      "Georgia",
+      "جورجيا"
+    ]
+  },
+  {
+    "english": "Germany",
+    "code": "DE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/de.png",
+    "arabic": "ألمانيا",
+    "aliases": [
+      "DE",
+      "Germany",
+      "ألمانيا",
+      "المانيا"
+    ]
+  },
+  {
+    "english": "Ghana",
+    "code": "GH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gh.png",
+    "arabic": "غانا",
+    "aliases": [
+      "GH",
+      "Ghana",
+      "غانا"
+    ]
+  },
+  {
+    "english": "Gibraltar",
+    "code": "GI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gi.png",
+    "arabic": "جبل طارق",
+    "aliases": [
+      "GI",
+      "Gibraltar",
+      "جبل طارق"
+    ]
+  },
+  {
+    "english": "Greece",
+    "code": "GR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gr.png",
+    "arabic": "اليونان",
+    "aliases": [
+      "GR",
+      "Greece",
+      "اليونان"
+    ]
+  },
+  {
+    "english": "Greenland",
+    "code": "GL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gl.png",
+    "arabic": "غرينلاند",
+    "aliases": [
+      "GL",
+      "Greenland",
+      "غرينلاند"
+    ]
+  },
+  {
+    "english": "Grenada",
+    "code": "GD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gd.png",
+    "arabic": "غرينادا",
+    "aliases": [
+      "GD",
+      "Grenada",
+      "غرينادا"
+    ]
+  },
+  {
+    "english": "Guadeloupe",
+    "code": "GP",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gp.png",
+    "arabic": "غوادلوب",
+    "aliases": [
+      "GP",
+      "Guadeloupe",
+      "غوادلوب"
+    ]
+  },
+  {
+    "english": "Guam",
+    "code": "GU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gu.png",
+    "arabic": "غوام",
+    "aliases": [
+      "GU",
+      "Guam",
+      "غوام"
+    ]
+  },
+  {
+    "english": "Guatemala",
+    "code": "GT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gt.png",
+    "arabic": "غواتيمالا",
+    "aliases": [
+      "GT",
+      "Guatemala",
+      "غواتيمالا"
+    ]
+  },
+  {
+    "english": "Guernsey",
+    "code": "GG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gg.png",
+    "arabic": "غيرنزي",
+    "aliases": [
+      "GG",
+      "Guernsey",
+      "غيرنزي"
+    ]
+  },
+  {
+    "english": "Guinea",
+    "code": "GN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gn.png",
+    "arabic": "غينيا",
+    "aliases": [
+      "GN",
+      "Guinea",
+      "غينيا"
+    ]
+  },
+  {
+    "english": "Guinea-Bissau",
+    "code": "GW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gw.png",
+    "arabic": "غينيا بيساو",
+    "aliases": [
+      "GW",
+      "Guinea-Bissau",
+      "غينيا بيساو"
+    ]
+  },
+  {
+    "english": "Guyana",
+    "code": "GY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gy.png",
+    "arabic": "غيانا",
+    "aliases": [
+      "GY",
+      "Guyana",
+      "غيانا"
+    ]
+  },
+  {
+    "english": "Haiti",
+    "code": "HT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ht.png",
+    "arabic": "هايتي",
+    "aliases": [
+      "HT",
+      "Haiti",
+      "هايتي"
+    ]
+  },
+  {
+    "english": "Heard Island and McDonald Islands",
+    "code": "HM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/hm.png",
+    "arabic": "جزيرة هيرد وجزر ماكدونالد",
+    "aliases": [
+      "HM",
+      "Heard Island and McDonald Islands",
+      "جزيرة هيرد وجزر ماكدونالد"
+    ]
+  },
+  {
+    "english": "Holy See (Vatican City State)",
+    "code": "VA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/va.png",
+    "arabic": "الفاتيكان",
+    "aliases": [
+      "Holy See (Vatican City State)",
+      "VA",
+      "الفاتيكان"
+    ]
+  },
+  {
+    "english": "Honduras",
+    "code": "HN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/hn.png",
+    "arabic": "هندوراس",
+    "aliases": [
+      "HN",
+      "Honduras",
+      "هندوراس"
+    ]
+  },
+  {
+    "english": "Hong Kong",
+    "code": "HK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/hk.png",
+    "arabic": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+    "aliases": [
+      "HK",
+      "Hong Kong",
+      "هونغ كونغ الصينية (منطقة إدارية خاصة)"
+    ]
+  },
+  {
+    "english": "Hungary",
+    "code": "HU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/hu.png",
+    "arabic": "هنغاريا",
+    "aliases": [
+      "HU",
+      "Hungary",
+      "هنغاريا"
+    ]
+  },
+  {
+    "english": "Iceland",
+    "code": "IS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/is.png",
+    "arabic": "آيسلندا",
+    "aliases": [
+      "IS",
+      "Iceland",
+      "آيسلندا"
+    ]
+  },
+  {
+    "english": "India",
+    "code": "IN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/in.png",
+    "arabic": "الهند",
+    "aliases": [
+      "IN",
+      "India",
+      "الهند"
+    ]
+  },
+  {
+    "english": "Indonesia",
+    "code": "ID",
+    "flag_url": "https://flags.restcountries.com/v5/w640/id.png",
+    "arabic": "إندونيسيا",
+    "aliases": [
+      "ID",
+      "Indonesia",
+      "إندونيسيا"
+    ]
+  },
+  {
+    "english": "Iran, Islamic Republic of",
+    "code": "IR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ir.png",
+    "arabic": "إيران",
+    "aliases": [
+      "IR",
+      "Iran, Islamic Republic of",
+      "إيران",
+      "ايران"
+    ]
+  },
+  {
+    "english": "Iraq",
+    "code": "IQ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/iq.png",
+    "arabic": "العراق",
+    "aliases": [
+      "IQ",
+      "Iraq",
+      "العراق"
+    ]
+  },
+  {
+    "english": "Ireland",
+    "code": "IE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ie.png",
+    "arabic": "أيرلندا",
+    "aliases": [
+      "IE",
+      "Ireland",
+      "أيرلندا"
+    ]
+  },
+  {
+    "english": "Isle of Man",
+    "code": "IM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/im.png",
+    "arabic": "جزيرة مان",
+    "aliases": [
+      "IM",
+      "Isle of Man",
+      "جزيرة مان"
+    ]
+  },
+  {
+    "english": "Israel",
+    "code": "IL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/il.png",
+    "arabic": "إسرائيل",
+    "aliases": [
+      "IL",
+      "Israel",
+      "إسرائيل"
+    ]
+  },
+  {
+    "english": "Italy",
+    "code": "IT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/it.png",
+    "arabic": "إيطاليا",
+    "aliases": [
+      "IT",
+      "Italy",
+      "إيطاليا",
+      "ايطاليا"
+    ]
+  },
+  {
+    "english": "Jamaica",
+    "code": "JM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/jm.png",
+    "arabic": "جامايكا",
+    "aliases": [
+      "JM",
+      "Jamaica",
+      "جامايكا"
+    ]
+  },
+  {
+    "english": "Japan",
+    "code": "JP",
+    "flag_url": "https://flags.restcountries.com/v5/w640/jp.png",
+    "arabic": "اليابان",
+    "aliases": [
+      "JP",
+      "Japan",
+      "اليابان"
+    ]
+  },
+  {
+    "english": "Jersey",
+    "code": "JE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/je.png",
+    "arabic": "جيرسي",
+    "aliases": [
+      "JE",
+      "Jersey",
+      "جيرسي"
+    ]
+  },
+  {
+    "english": "Jordan",
+    "code": "JO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/jo.png",
+    "arabic": "الأردن",
+    "aliases": [
+      "JO",
+      "Jordan",
+      "الأردن",
+      "الاردن"
+    ]
+  },
+  {
+    "english": "Kazakhstan",
+    "code": "KZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kz.png",
+    "arabic": "كازاخستان",
+    "aliases": [
+      "KZ",
+      "Kazakhstan",
+      "كازاخستان"
+    ]
+  },
+  {
+    "english": "Kenya",
+    "code": "KE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ke.png",
+    "arabic": "كينيا",
+    "aliases": [
+      "KE",
+      "Kenya",
+      "كينيا"
+    ]
+  },
+  {
+    "english": "Kiribati",
+    "code": "KI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ki.png",
+    "arabic": "كيريباتي",
+    "aliases": [
+      "KI",
+      "Kiribati",
+      "كيريباتي"
+    ]
+  },
+  {
+    "english": "Korea, Democratic People's Republic of",
+    "code": "KP",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kp.png",
+    "arabic": "كوريا الشمالية",
+    "aliases": [
+      "KP",
+      "Korea, Democratic People's Republic of",
+      "كوريا الشمالية"
+    ]
+  },
+  {
+    "english": "Korea, Republic of",
+    "code": "KR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kr.png",
+    "arabic": "كوريا الجنوبية",
+    "aliases": [
+      "KR",
+      "Korea, Republic of",
+      "كوريا الجنوبية"
+    ]
+  },
+  {
+    "english": "Kosovo",
+    "code": "XK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/xk.png",
+    "arabic": "كوسوفو",
+    "aliases": [
+      "Kosovo",
+      "XK",
+      "كوسوفو"
+    ]
+  },
+  {
+    "english": "Kuwait",
+    "code": "KW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kw.png",
+    "arabic": "الكويت",
+    "aliases": [
+      "KW",
+      "Kuwait",
+      "الكويت"
+    ]
+  },
+  {
+    "english": "Kyrgyzstan",
+    "code": "KG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kg.png",
+    "arabic": "قيرغيزستان",
+    "aliases": [
+      "KG",
+      "Kyrgyzstan",
+      "قيرغيزستان"
+    ]
+  },
+  {
+    "english": "Lao People's Democratic Republic",
+    "code": "LA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/la.png",
+    "arabic": "لاوس",
+    "aliases": [
+      "LA",
+      "Lao People's Democratic Republic",
+      "لاوس"
+    ]
+  },
+  {
+    "english": "Latvia",
+    "code": "LV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lv.png",
+    "arabic": "لاتفيا",
+    "aliases": [
+      "LV",
+      "Latvia",
+      "لاتفيا"
+    ]
+  },
+  {
+    "english": "Lebanon",
+    "code": "LB",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lb.png",
+    "arabic": "لبنان",
+    "aliases": [
+      "LB",
+      "Lebanon",
+      "لبنان"
+    ]
+  },
+  {
+    "english": "Lesotho",
+    "code": "LS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ls.png",
+    "arabic": "ليسوتو",
+    "aliases": [
+      "LS",
+      "Lesotho",
+      "ليسوتو"
+    ]
+  },
+  {
+    "english": "Liberia",
+    "code": "LR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lr.png",
+    "arabic": "ليبيريا",
+    "aliases": [
+      "LR",
+      "Liberia",
+      "ليبيريا"
+    ]
+  },
+  {
+    "english": "Libya",
+    "code": "LY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ly.png",
+    "arabic": "ليبيا",
+    "aliases": [
+      "LY",
+      "Libya",
+      "ليبيا"
+    ]
+  },
+  {
+    "english": "Liechtenstein",
+    "code": "LI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/li.png",
+    "arabic": "ليختنشتاين",
+    "aliases": [
+      "LI",
+      "Liechtenstein",
+      "ليختنشتاين"
+    ]
+  },
+  {
+    "english": "Lithuania",
+    "code": "LT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lt.png",
+    "arabic": "ليتوانيا",
+    "aliases": [
+      "LT",
+      "Lithuania",
+      "ليتوانيا"
+    ]
+  },
+  {
+    "english": "Luxembourg",
+    "code": "LU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lu.png",
+    "arabic": "لوكسمبورغ",
+    "aliases": [
+      "LU",
+      "Luxembourg",
+      "لوكسمبورغ"
+    ]
+  },
+  {
+    "english": "Macao",
+    "code": "MO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mo.png",
+    "arabic": "منطقة ماكاو الإدارية الخاصة",
+    "aliases": [
+      "MO",
+      "Macao",
+      "منطقة ماكاو الإدارية الخاصة"
+    ]
+  },
+  {
+    "english": "Madagascar",
+    "code": "MG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mg.png",
+    "arabic": "مدغشقر",
+    "aliases": [
+      "MG",
+      "Madagascar",
+      "مدغشقر"
+    ]
+  },
+  {
+    "english": "Malawi",
+    "code": "MW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mw.png",
+    "arabic": "ملاوي",
+    "aliases": [
+      "MW",
+      "Malawi",
+      "ملاوي"
+    ]
+  },
+  {
+    "english": "Malaysia",
+    "code": "MY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/my.png",
+    "arabic": "ماليزيا",
+    "aliases": [
+      "MY",
+      "Malaysia",
+      "ماليزيا"
+    ]
+  },
+  {
+    "english": "Maldives",
+    "code": "MV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mv.png",
+    "arabic": "جزر المالديف",
+    "aliases": [
+      "MV",
+      "Maldives",
+      "جزر المالديف"
+    ]
+  },
+  {
+    "english": "Mali",
+    "code": "ML",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ml.png",
+    "arabic": "مالي",
+    "aliases": [
+      "ML",
+      "Mali",
+      "مالي"
+    ]
+  },
+  {
+    "english": "Malta",
+    "code": "MT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mt.png",
+    "arabic": "مالطا",
+    "aliases": [
+      "MT",
+      "Malta",
+      "مالطا"
+    ]
+  },
+  {
+    "english": "Marshall Islands",
+    "code": "MH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mh.png",
+    "arabic": "جزر مارشال",
+    "aliases": [
+      "MH",
+      "Marshall Islands",
+      "جزر مارشال"
+    ]
+  },
+  {
+    "english": "Martinique",
+    "code": "MQ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mq.png",
+    "arabic": "جزر المارتينيك",
+    "aliases": [
+      "MQ",
+      "Martinique",
+      "جزر المارتينيك"
+    ]
+  },
+  {
+    "english": "Mauritania",
+    "code": "MR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mr.png",
+    "arabic": "موريتانيا",
+    "aliases": [
+      "MR",
+      "Mauritania",
+      "موريتانيا"
+    ]
+  },
+  {
+    "english": "Mauritius",
+    "code": "MU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mu.png",
+    "arabic": "موريشيوس",
+    "aliases": [
+      "MU",
+      "Mauritius",
+      "موريشيوس"
+    ]
+  },
+  {
+    "english": "Mayotte",
+    "code": "YT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/yt.png",
+    "arabic": "مايوت",
+    "aliases": [
+      "Mayotte",
+      "YT",
+      "مايوت"
+    ]
+  },
+  {
+    "english": "Mexico",
+    "code": "MX",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mx.png",
+    "arabic": "المكسيك",
+    "aliases": [
+      "MX",
+      "Mexico",
+      "المكسيك"
+    ]
+  },
+  {
+    "english": "Micronesia, Federated States of",
+    "code": "FM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/fm.png",
+    "arabic": "ميكرونيزيا",
+    "aliases": [
+      "FM",
+      "Micronesia, Federated States of",
+      "ميكرونيزيا"
+    ]
+  },
+  {
+    "english": "Moldova, Republic of",
+    "code": "MD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/md.png",
+    "arabic": "مولدوفا",
+    "aliases": [
+      "MD",
+      "Moldova, Republic of",
+      "مولدوفا"
+    ]
+  },
+  {
+    "english": "Monaco",
+    "code": "MC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mc.png",
+    "arabic": "موناكو",
+    "aliases": [
+      "MC",
+      "Monaco",
+      "موناكو"
+    ]
+  },
+  {
+    "english": "Mongolia",
+    "code": "MN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mn.png",
+    "arabic": "منغوليا",
+    "aliases": [
+      "MN",
+      "Mongolia",
+      "منغوليا"
+    ]
+  },
+  {
+    "english": "Montenegro",
+    "code": "ME",
+    "flag_url": "https://flags.restcountries.com/v5/w640/me.png",
+    "arabic": "الجبل الأسود",
+    "aliases": [
+      "ME",
+      "Montenegro",
+      "الجبل الأسود"
+    ]
+  },
+  {
+    "english": "Montserrat",
+    "code": "MS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ms.png",
+    "arabic": "مونتسرات",
+    "aliases": [
+      "MS",
+      "Montserrat",
+      "مونتسرات"
+    ]
+  },
+  {
+    "english": "Morocco",
+    "code": "MA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ma.png",
+    "arabic": "المغرب",
+    "aliases": [
+      "MA",
+      "Morocco",
+      "المغرب"
+    ]
+  },
+  {
+    "english": "Mozambique",
+    "code": "MZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mz.png",
+    "arabic": "موزمبيق",
+    "aliases": [
+      "MZ",
+      "Mozambique",
+      "موزمبيق"
+    ]
+  },
+  {
+    "english": "Myanmar",
+    "code": "MM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mm.png",
+    "arabic": "ميانمار (بورما)",
+    "aliases": [
+      "MM",
+      "Myanmar",
+      "بورما",
+      "ميانمار",
+      "ميانمار (بورما)"
+    ]
+  },
+  {
+    "english": "Namibia",
+    "code": "NA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/na.png",
+    "arabic": "ناميبيا",
+    "aliases": [
+      "NA",
+      "Namibia",
+      "ناميبيا"
+    ]
+  },
+  {
+    "english": "Nauru",
+    "code": "NR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nr.png",
+    "arabic": "ناورو",
+    "aliases": [
+      "NR",
+      "Nauru",
+      "ناورو"
+    ]
+  },
+  {
+    "english": "Nepal",
+    "code": "NP",
+    "flag_url": "https://flags.restcountries.com/v5/w640/np.png",
+    "arabic": "نيبال",
+    "aliases": [
+      "NP",
+      "Nepal",
+      "نيبال"
+    ]
+  },
+  {
+    "english": "Netherlands",
+    "code": "NL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nl.png",
+    "arabic": "هولندا",
+    "aliases": [
+      "NL",
+      "Netherlands",
+      "هولندا"
+    ]
+  },
+  {
+    "english": "New Caledonia",
+    "code": "NC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nc.png",
+    "arabic": "كاليدونيا الجديدة",
+    "aliases": [
+      "NC",
+      "New Caledonia",
+      "كاليدونيا الجديدة"
+    ]
+  },
+  {
+    "english": "New Zealand",
+    "code": "NZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nz.png",
+    "arabic": "نيوزيلندا",
+    "aliases": [
+      "NZ",
+      "New Zealand",
+      "نيوزيلندا"
+    ]
+  },
+  {
+    "english": "Nicaragua",
+    "code": "NI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ni.png",
+    "arabic": "نيكاراغوا",
+    "aliases": [
+      "NI",
+      "Nicaragua",
+      "نيكاراغوا"
+    ]
+  },
+  {
+    "english": "Niger",
+    "code": "NE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ne.png",
+    "arabic": "النيجر",
+    "aliases": [
+      "NE",
+      "Niger",
+      "النيجر"
+    ]
+  },
+  {
+    "english": "Nigeria",
+    "code": "NG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ng.png",
+    "arabic": "نيجيريا",
+    "aliases": [
+      "NG",
+      "Nigeria",
+      "نيجيريا"
+    ]
+  },
+  {
+    "english": "Niue",
+    "code": "NU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nu.png",
+    "arabic": "نيوي",
+    "aliases": [
+      "NU",
+      "Niue",
+      "نيوي"
+    ]
+  },
+  {
+    "english": "Norfolk Island",
+    "code": "NF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/nf.png",
+    "arabic": "جزيرة نورفولك",
+    "aliases": [
+      "NF",
+      "Norfolk Island",
+      "جزيرة نورفولك"
+    ]
+  },
+  {
+    "english": "North Macedonia",
+    "code": "MK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mk.png",
+    "arabic": "مقدونيا الشمالية",
+    "aliases": [
+      "MK",
+      "North Macedonia",
+      "مقدونيا الشمالية"
+    ]
+  },
+  {
+    "english": "Northern Ireland",
+    "code": "GB-NIR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gb-nir.png",
+    "arabic": "المملكة المتحدة",
+    "aliases": [
+      "GB-NIR",
+      "Northern Ireland",
+      "إنجلترا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "بريطانيا"
+    ]
+  },
+  {
+    "english": "Northern Mariana Islands",
+    "code": "MP",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mp.png",
+    "arabic": "جزر ماريانا الشمالية",
+    "aliases": [
+      "MP",
+      "Northern Mariana Islands",
+      "جزر ماريانا الشمالية"
+    ]
+  },
+  {
+    "english": "Norway",
+    "code": "NO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/no.png",
+    "arabic": "النرويج",
+    "aliases": [
+      "NO",
+      "Norway",
+      "النرويج"
+    ]
+  },
+  {
+    "english": "Oman",
+    "code": "OM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/om.png",
+    "arabic": "عُمان",
+    "aliases": [
+      "OM",
+      "Oman",
+      "عمان",
+      "عُمان"
+    ]
+  },
+  {
+    "english": "Pakistan",
+    "code": "PK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pk.png",
+    "arabic": "باكستان",
+    "aliases": [
+      "PK",
+      "Pakistan",
+      "باكستان"
+    ]
+  },
+  {
+    "english": "Palau",
+    "code": "PW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pw.png",
+    "arabic": "بالاو",
+    "aliases": [
+      "PW",
+      "Palau",
+      "بالاو"
+    ]
+  },
+  {
+    "english": "Palestine, State of",
+    "code": "PS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ps.png",
+    "arabic": "الأراضي الفلسطينية",
+    "aliases": [
+      "PS",
+      "Palestine, State of",
+      "الأراضي الفلسطينية",
+      "دولة فلسطين",
+      "فلسطين"
+    ]
+  },
+  {
+    "english": "Panama",
+    "code": "PA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pa.png",
+    "arabic": "بنما",
+    "aliases": [
+      "PA",
+      "Panama",
+      "بنما"
+    ]
+  },
+  {
+    "english": "Papua New Guinea",
+    "code": "PG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pg.png",
+    "arabic": "بابوا غينيا الجديدة",
+    "aliases": [
+      "PG",
+      "Papua New Guinea",
+      "بابوا غينيا الجديدة"
+    ]
+  },
+  {
+    "english": "Paraguay",
+    "code": "PY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/py.png",
+    "arabic": "باراغواي",
+    "aliases": [
+      "PY",
+      "Paraguay",
+      "باراغواي"
+    ]
+  },
+  {
+    "english": "Peru",
+    "code": "PE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pe.png",
+    "arabic": "بيرو",
+    "aliases": [
+      "PE",
+      "Peru",
+      "بيرو"
+    ]
+  },
+  {
+    "english": "Philippines",
+    "code": "PH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ph.png",
+    "arabic": "الفلبين",
+    "aliases": [
+      "PH",
+      "Philippines",
+      "الفلبين"
+    ]
+  },
+  {
+    "english": "Pitcairn",
+    "code": "PN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pn.png",
+    "arabic": "جزر بيتكيرن",
+    "aliases": [
+      "PN",
+      "Pitcairn",
+      "جزر بيتكيرن"
+    ]
+  },
+  {
+    "english": "Poland",
+    "code": "PL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pl.png",
+    "arabic": "بولندا",
+    "aliases": [
+      "PL",
+      "Poland",
+      "بولندا"
+    ]
+  },
+  {
+    "english": "Portugal",
+    "code": "PT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pt.png",
+    "arabic": "البرتغال",
+    "aliases": [
+      "PT",
+      "Portugal",
+      "البرتغال"
+    ]
+  },
+  {
+    "english": "Puerto Rico",
+    "code": "PR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pr.png",
+    "arabic": "بورتوريكو",
+    "aliases": [
+      "PR",
+      "Puerto Rico",
+      "بورتوريكو"
+    ]
+  },
+  {
+    "english": "Qatar",
+    "code": "QA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/qa.png",
+    "arabic": "قطر",
+    "aliases": [
+      "QA",
+      "Qatar",
+      "قطر"
+    ]
+  },
+  {
+    "english": "Romania",
+    "code": "RO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ro.png",
+    "arabic": "رومانيا",
+    "aliases": [
+      "RO",
+      "Romania",
+      "رومانيا"
+    ]
+  },
+  {
+    "english": "Russian Federation",
+    "code": "RU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ru.png",
+    "arabic": "روسيا",
+    "aliases": [
+      "RU",
+      "Russian Federation",
+      "روسيا"
+    ]
+  },
+  {
+    "english": "Rwanda",
+    "code": "RW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/rw.png",
+    "arabic": "رواندا",
+    "aliases": [
+      "RW",
+      "Rwanda",
+      "رواندا"
+    ]
+  },
+  {
+    "english": "Réunion",
+    "code": "RE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/re.png",
+    "arabic": "روينيون",
+    "aliases": [
+      "RE",
+      "Réunion",
+      "روينيون"
+    ]
+  },
+  {
+    "english": "Saint Barthélemy",
+    "code": "BL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/bl.png",
+    "arabic": "سان بارتليمي",
+    "aliases": [
+      "BL",
+      "Saint Barthélemy",
+      "سان بارتليمي"
+    ]
+  },
+  {
+    "english": "Saint Helena, Ascension and Tristan da Cunha",
+    "code": "SH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sh.png",
+    "arabic": "سانت هيلينا",
+    "aliases": [
+      "SH",
+      "Saint Helena, Ascension and Tristan da Cunha",
+      "سانت هيلينا"
+    ]
+  },
+  {
+    "english": "Saint Kitts and Nevis",
+    "code": "KN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/kn.png",
+    "arabic": "سانت كيتس ونيفيس",
+    "aliases": [
+      "KN",
+      "Saint Kitts and Nevis",
+      "سانت كيتس ونيفيس"
+    ]
+  },
+  {
+    "english": "Saint Lucia",
+    "code": "LC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lc.png",
+    "arabic": "سانت لوسيا",
+    "aliases": [
+      "LC",
+      "Saint Lucia",
+      "سانت لوسيا"
+    ]
+  },
+  {
+    "english": "Saint Martin (French part)",
+    "code": "MF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/mf.png",
+    "arabic": "سان مارتن",
+    "aliases": [
+      "MF",
+      "Saint Martin (French part)",
+      "سان مارتن"
+    ]
+  },
+  {
+    "english": "Saint Pierre and Miquelon",
+    "code": "PM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/pm.png",
+    "arabic": "سان بيير ومكويلون",
+    "aliases": [
+      "PM",
+      "Saint Pierre and Miquelon",
+      "سان بيير ومكويلون"
+    ]
+  },
+  {
+    "english": "Saint Vincent and the Grenadines",
+    "code": "VC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/vc.png",
+    "arabic": "سانت فنسنت وجزر غرينادين",
+    "aliases": [
+      "Saint Vincent and the Grenadines",
+      "VC",
+      "سانت فنسنت وجزر غرينادين"
+    ]
+  },
+  {
+    "english": "Samoa",
+    "code": "WS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ws.png",
+    "arabic": "ساموا",
+    "aliases": [
+      "Samoa",
+      "WS",
+      "ساموا"
+    ]
+  },
+  {
+    "english": "San Marino",
+    "code": "SM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sm.png",
+    "arabic": "سان مارينو",
+    "aliases": [
+      "SM",
+      "San Marino",
+      "سان مارينو"
+    ]
+  },
+  {
+    "english": "Sao Tome and Principe",
+    "code": "ST",
+    "flag_url": "https://flags.restcountries.com/v5/w640/st.png",
+    "arabic": "ساو تومي وبرينسيبي",
+    "aliases": [
+      "ST",
+      "Sao Tome and Principe",
+      "ساو تومي وبرينسيبي"
+    ]
+  },
+  {
+    "english": "Saudi Arabia",
+    "code": "SA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sa.png",
+    "arabic": "المملكة العربية السعودية",
+    "aliases": [
+      "SA",
+      "Saudi Arabia",
+      "السعودية",
+      "المملكة العربية السعودية"
+    ]
+  },
+  {
+    "english": "Scotland",
+    "code": "GB-SCT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gb-sct.png",
+    "arabic": "المملكة المتحدة",
+    "aliases": [
+      "GB-SCT",
+      "Scotland",
+      "إنجلترا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "بريطانيا"
+    ]
+  },
+  {
+    "english": "Senegal",
+    "code": "SN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sn.png",
+    "arabic": "السنغال",
+    "aliases": [
+      "SN",
+      "Senegal",
+      "السنغال"
+    ]
+  },
+  {
+    "english": "Serbia",
+    "code": "RS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/rs.png",
+    "arabic": "صربيا",
+    "aliases": [
+      "RS",
+      "Serbia",
+      "صربيا"
+    ]
+  },
+  {
+    "english": "Seychelles",
+    "code": "SC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sc.png",
+    "arabic": "سيشل",
+    "aliases": [
+      "SC",
+      "Seychelles",
+      "سيشل"
+    ]
+  },
+  {
+    "english": "Sierra Leone",
+    "code": "SL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sl.png",
+    "arabic": "سيراليون",
+    "aliases": [
+      "SL",
+      "Sierra Leone",
+      "سيراليون"
+    ]
+  },
+  {
+    "english": "Singapore",
+    "code": "SG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sg.png",
+    "arabic": "سنغافورة",
+    "aliases": [
+      "SG",
+      "Singapore",
+      "سنغافورة"
+    ]
+  },
+  {
+    "english": "Sint Maarten (Dutch part)",
+    "code": "SX",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sx.png",
+    "arabic": "سانت مارتن",
+    "aliases": [
+      "SX",
+      "Sint Maarten (Dutch part)",
+      "سانت مارتن"
+    ]
+  },
+  {
+    "english": "Slovakia",
+    "code": "SK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sk.png",
+    "arabic": "سلوفاكيا",
+    "aliases": [
+      "SK",
+      "Slovakia",
+      "سلوفاكيا"
+    ]
+  },
+  {
+    "english": "Slovenia",
+    "code": "SI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/si.png",
+    "arabic": "سلوفينيا",
+    "aliases": [
+      "SI",
+      "Slovenia",
+      "سلوفينيا"
+    ]
+  },
+  {
+    "english": "Solomon Islands",
+    "code": "SB",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sb.png",
+    "arabic": "جزر سليمان",
+    "aliases": [
+      "SB",
+      "Solomon Islands",
+      "جزر سليمان"
+    ]
+  },
+  {
+    "english": "Somalia",
+    "code": "SO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/so.png",
+    "arabic": "الصومال",
+    "aliases": [
+      "SO",
+      "Somalia",
+      "الصومال"
+    ]
+  },
+  {
+    "english": "South Africa",
+    "code": "ZA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/za.png",
+    "arabic": "جنوب أفريقيا",
+    "aliases": [
+      "South Africa",
+      "ZA",
+      "جنوب أفريقيا",
+      "جنوب افريقيا"
+    ]
+  },
+  {
+    "english": "South Georgia and the South Sandwich Islands",
+    "code": "GS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gs.png",
+    "arabic": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+    "aliases": [
+      "GS",
+      "South Georgia and the South Sandwich Islands",
+      "جورجيا الجنوبية وجزر ساندويتش الجنوبية"
+    ]
+  },
+  {
+    "english": "South Sudan",
+    "code": "SS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ss.png",
+    "arabic": "جنوب السودان",
+    "aliases": [
+      "SS",
+      "South Sudan",
+      "جنوب السودان"
+    ]
+  },
+  {
+    "english": "Spain",
+    "code": "ES",
+    "flag_url": "https://flags.restcountries.com/v5/w640/es.png",
+    "arabic": "إسبانيا",
+    "aliases": [
+      "ES",
+      "Spain",
+      "إسبانيا",
+      "اسبانيا"
+    ]
+  },
+  {
+    "english": "Sri Lanka",
+    "code": "LK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/lk.png",
+    "arabic": "سريلانكا",
+    "aliases": [
+      "LK",
+      "Sri Lanka",
+      "سريلانكا"
+    ]
+  },
+  {
+    "english": "Sudan",
+    "code": "SD",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sd.png",
+    "arabic": "السودان",
+    "aliases": [
+      "SD",
+      "Sudan",
+      "السودان"
+    ]
+  },
+  {
+    "english": "Suriname",
+    "code": "SR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sr.png",
+    "arabic": "سورينام",
+    "aliases": [
+      "SR",
+      "Suriname",
+      "سورينام"
+    ]
+  },
+  {
+    "english": "Svalbard and Jan Mayen",
+    "code": "SJ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sj.png",
+    "arabic": "سفالبارد وجان ماين",
+    "aliases": [
+      "SJ",
+      "Svalbard and Jan Mayen",
+      "سفالبارد وجان ماين"
+    ]
+  },
+  {
+    "english": "Sweden",
+    "code": "SE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/se.png",
+    "arabic": "السويد",
+    "aliases": [
+      "SE",
+      "Sweden",
+      "السويد"
+    ]
+  },
+  {
+    "english": "Switzerland",
+    "code": "CH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ch.png",
+    "arabic": "سويسرا",
+    "aliases": [
+      "CH",
+      "Switzerland",
+      "سويسرا"
+    ]
+  },
+  {
+    "english": "Syrian Arab Republic",
+    "code": "SY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/sy.png",
+    "arabic": "سوريا",
+    "aliases": [
+      "SY",
+      "Syrian Arab Republic",
+      "سوريا"
+    ]
+  },
+  {
+    "english": "Taiwan, Province of China",
+    "code": "TW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tw.png",
+    "arabic": "تايوان",
+    "aliases": [
+      "TW",
+      "Taiwan, Province of China",
+      "تايوان"
+    ]
+  },
+  {
+    "english": "Tajikistan",
+    "code": "TJ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tj.png",
+    "arabic": "طاجيكستان",
+    "aliases": [
+      "TJ",
+      "Tajikistan",
+      "طاجيكستان"
+    ]
+  },
+  {
+    "english": "Tanzania, United Republic of",
+    "code": "TZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tz.png",
+    "arabic": "تنزانيا",
+    "aliases": [
+      "TZ",
+      "Tanzania, United Republic of",
+      "تنزانيا"
+    ]
+  },
+  {
+    "english": "Thailand",
+    "code": "TH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/th.png",
+    "arabic": "تايلاند",
+    "aliases": [
+      "TH",
+      "Thailand",
+      "تايلاند"
+    ]
+  },
+  {
+    "english": "Timor-Leste",
+    "code": "TL",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tl.png",
+    "arabic": "تيمور - ليشتي",
+    "aliases": [
+      "TL",
+      "Timor-Leste",
+      "تيمور - ليشتي"
+    ]
+  },
+  {
+    "english": "Togo",
+    "code": "TG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tg.png",
+    "arabic": "توغو",
+    "aliases": [
+      "TG",
+      "Togo",
+      "توغو"
+    ]
+  },
+  {
+    "english": "Tokelau",
+    "code": "TK",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tk.png",
+    "arabic": "توكيلاو",
+    "aliases": [
+      "TK",
+      "Tokelau",
+      "توكيلاو"
+    ]
+  },
+  {
+    "english": "Tonga",
+    "code": "TO",
+    "flag_url": "https://flags.restcountries.com/v5/w640/to.png",
+    "arabic": "تونغا",
+    "aliases": [
+      "TO",
+      "Tonga",
+      "تونغا"
+    ]
+  },
+  {
+    "english": "Trinidad and Tobago",
+    "code": "TT",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tt.png",
+    "arabic": "ترينيداد وتوباغو",
+    "aliases": [
+      "TT",
+      "Trinidad and Tobago",
+      "ترينيداد وتوباغو"
+    ]
+  },
+  {
+    "english": "Tunisia",
+    "code": "TN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tn.png",
+    "arabic": "تونس",
+    "aliases": [
+      "TN",
+      "Tunisia",
+      "تونس"
+    ]
+  },
+  {
+    "english": "Turkmenistan",
+    "code": "TM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tm.png",
+    "arabic": "تركمانستان",
+    "aliases": [
+      "TM",
+      "Turkmenistan",
+      "تركمانستان"
+    ]
+  },
+  {
+    "english": "Turks and Caicos Islands",
+    "code": "TC",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tc.png",
+    "arabic": "جزر توركس وكايكوس",
+    "aliases": [
+      "TC",
+      "Turks and Caicos Islands",
+      "جزر توركس وكايكوس"
+    ]
+  },
+  {
+    "english": "Tuvalu",
+    "code": "TV",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tv.png",
+    "arabic": "توفالو",
+    "aliases": [
+      "TV",
+      "Tuvalu",
+      "توفالو"
+    ]
+  },
+  {
+    "english": "Türkiye",
+    "code": "TR",
+    "flag_url": "https://flags.restcountries.com/v5/w640/tr.png",
+    "arabic": "تركيا",
+    "aliases": [
+      "TR",
+      "Türkiye",
+      "تركيا"
+    ]
+  },
+  {
+    "english": "Uganda",
+    "code": "UG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ug.png",
+    "arabic": "أوغندا",
+    "aliases": [
+      "UG",
+      "Uganda",
+      "أوغندا",
+      "اوغندا"
+    ]
+  },
+  {
+    "english": "Ukraine",
+    "code": "UA",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ua.png",
+    "arabic": "أوكرانيا",
+    "aliases": [
+      "UA",
+      "Ukraine",
+      "أوكرانيا",
+      "اوكرانيا"
+    ]
+  },
+  {
+    "english": "United Arab Emirates",
+    "code": "AE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ae.png",
+    "arabic": "الإمارات العربية المتحدة",
+    "aliases": [
+      "AE",
+      "United Arab Emirates",
+      "الإمارات",
+      "الإمارات العربية المتحدة",
+      "الامارات"
+    ]
+  },
+  {
+    "english": "United Kingdom",
+    "code": "GB",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gb.png",
+    "arabic": "المملكة المتحدة",
+    "aliases": [
+      "GB",
+      "United Kingdom",
+      "إنجلترا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "بريطانيا"
+    ]
+  },
+  {
+    "english": "United States",
+    "code": "US",
+    "flag_url": "https://flags.restcountries.com/v5/w640/us.png",
+    "arabic": "الولايات المتحدة",
+    "aliases": [
+      "US",
+      "United States",
+      "أمريكا",
+      "الولايات المتحدة",
+      "الولايات المتحدة الأمريكية",
+      "امريكا"
+    ]
+  },
+  {
+    "english": "United States Minor Outlying Islands",
+    "code": "UM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/um.png",
+    "arabic": "جزر الولايات المتحدة النائية",
+    "aliases": [
+      "UM",
+      "United States Minor Outlying Islands",
+      "جزر الولايات المتحدة النائية"
+    ]
+  },
+  {
+    "english": "Uruguay",
+    "code": "UY",
+    "flag_url": "https://flags.restcountries.com/v5/w640/uy.png",
+    "arabic": "أورغواي",
+    "aliases": [
+      "UY",
+      "Uruguay",
+      "أورغواي"
+    ]
+  },
+  {
+    "english": "Uzbekistan",
+    "code": "UZ",
+    "flag_url": "https://flags.restcountries.com/v5/w640/uz.png",
+    "arabic": "أوزبكستان",
+    "aliases": [
+      "UZ",
+      "Uzbekistan",
+      "أوزبكستان"
+    ]
+  },
+  {
+    "english": "Vanuatu",
+    "code": "VU",
+    "flag_url": "https://flags.restcountries.com/v5/w640/vu.png",
+    "arabic": "فانواتو",
+    "aliases": [
+      "VU",
+      "Vanuatu",
+      "فانواتو"
+    ]
+  },
+  {
+    "english": "Venezuela, Bolivarian Republic of",
+    "code": "VE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ve.png",
+    "arabic": "فنزويلا",
+    "aliases": [
+      "VE",
+      "Venezuela, Bolivarian Republic of",
+      "فنزويلا"
+    ]
+  },
+  {
+    "english": "Viet Nam",
+    "code": "VN",
+    "flag_url": "https://flags.restcountries.com/v5/w640/vn.png",
+    "arabic": "فيتنام",
+    "aliases": [
+      "VN",
+      "Viet Nam",
+      "فيتنام"
+    ]
+  },
+  {
+    "english": "Virgin Islands, British",
+    "code": "VG",
+    "flag_url": "https://flags.restcountries.com/v5/w640/vg.png",
+    "arabic": "جزر فيرجن البريطانية",
+    "aliases": [
+      "VG",
+      "Virgin Islands, British",
+      "جزر فيرجن البريطانية"
+    ]
+  },
+  {
+    "english": "Virgin Islands, U.S.",
+    "code": "VI",
+    "flag_url": "https://flags.restcountries.com/v5/w640/vi.png",
+    "arabic": "جزر فيرجن الأمريكية",
+    "aliases": [
+      "VI",
+      "Virgin Islands, U.S.",
+      "جزر فيرجن الأمريكية"
+    ]
+  },
+  {
+    "english": "Wales",
+    "code": "GB-WLS",
+    "flag_url": "https://flags.restcountries.com/v5/w640/gb-wls.png",
+    "arabic": "المملكة المتحدة",
+    "aliases": [
+      "GB-WLS",
+      "Wales",
+      "إنجلترا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "بريطانيا"
+    ]
+  },
+  {
+    "english": "Wallis and Futuna",
+    "code": "WF",
+    "flag_url": "https://flags.restcountries.com/v5/w640/wf.png",
+    "arabic": "جزر والس وفوتونا",
+    "aliases": [
+      "WF",
+      "Wallis and Futuna",
+      "جزر والس وفوتونا"
+    ]
+  },
+  {
+    "english": "Western Sahara",
+    "code": "EH",
+    "flag_url": "https://flags.restcountries.com/v5/w640/eh.png",
+    "arabic": "الصحراء الغربية",
+    "aliases": [
+      "EH",
+      "Western Sahara",
+      "الصحراء الغربية"
+    ]
+  },
+  {
+    "english": "Yemen",
+    "code": "YE",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ye.png",
+    "arabic": "اليمن",
+    "aliases": [
+      "YE",
+      "Yemen",
+      "اليمن"
+    ]
+  },
+  {
+    "english": "Zambia",
+    "code": "ZM",
+    "flag_url": "https://flags.restcountries.com/v5/w640/zm.png",
+    "arabic": "زامبيا",
+    "aliases": [
+      "ZM",
+      "Zambia",
+      "زامبيا"
+    ]
+  },
+  {
+    "english": "Zimbabwe",
+    "code": "ZW",
+    "flag_url": "https://flags.restcountries.com/v5/w640/zw.png",
+    "arabic": "زيمبابوي",
+    "aliases": [
+      "ZW",
+      "Zimbabwe",
+      "زيمبابوي"
+    ]
+  },
+  {
+    "english": "Åland Islands",
+    "code": "AX",
+    "flag_url": "https://flags.restcountries.com/v5/w640/ax.png",
+    "arabic": "جزر آلاند",
+    "aliases": [
+      "AX",
+      "Åland Islands",
+      "جزر آلاند"
+    ]
+  }
+]
