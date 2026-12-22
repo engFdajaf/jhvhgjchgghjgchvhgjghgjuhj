@@ -31,6 +31,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         float hp = 100;
         float shootCd;
         float moveAmount;
+        float animationPhase;
         float patrolX;
         float patrolZ;
         EnemyState state = EnemyState.PATROL;
@@ -97,22 +98,33 @@ public class GameRenderer implements GLSurfaceView.Renderer {
     private static class Obstacle {
         float x;
         float z;
+        float yOffset;
         float w;
         float h;
         float d;
         float r;
         float g;
         float b;
+        float pattern;
+        boolean solid;
 
         Obstacle(float x, float z, float w, float h, float d, float r, float g, float b) {
+            this(x, z, 0, w, h, d, r, g, b, 2.0f, true);
+        }
+
+        Obstacle(float x, float z, float yOffset, float w, float h, float d,
+                 float r, float g, float b, float pattern, boolean solid) {
             this.x = x;
             this.z = z;
+            this.yOffset = yOffset;
             this.w = w;
             this.h = h;
             this.d = d;
             this.r = r;
             this.g = g;
             this.b = b;
+            this.pattern = pattern;
+            this.solid = solid;
         }
     }
 
@@ -176,8 +188,20 @@ public class GameRenderer implements GLSurfaceView.Renderer {
     private float moveForward;
     private float moveStrafe;
     private float playerMoveAmount;
+    private float playerVelX;
+    private float playerVelZ;
+    private float animationPhase;
+    private float landingDip;
     private float sensitivity = 1.0f;
     private float recoil;
+    private float currentFov = 60.0f;
+    private float smoothCamX;
+    private float smoothCamY;
+    private float smoothCamZ;
+    private float smoothTargetX;
+    private float smoothTargetY;
+    private float smoothTargetZ;
+    private boolean cameraInitialized;
 
     private int playerHP = 100;
     private int kills;
@@ -269,6 +293,8 @@ public class GameRenderer implements GLSurfaceView.Renderer {
             moveForward = 0;
             moveStrafe = 0;
             playerMoveAmount = 0;
+            playerVelX = 0;
+            playerVelZ = 0;
             aiming = false;
             crouching = false;
             running = false;
@@ -335,6 +361,12 @@ public class GameRenderer implements GLSurfaceView.Renderer {
             moveForward = 0;
             moveStrafe = 0;
             playerMoveAmount = 0;
+            playerVelX = 0;
+            playerVelZ = 0;
+            animationPhase = 0;
+            landingDip = 0;
+            currentFov = 60.0f;
+            cameraInitialized = false;
             currentWeapon = 0;
             ammo = new int[WEAPON_NAMES.length];
             reserve = new int[WEAPON_NAMES.length];
@@ -487,9 +519,13 @@ public class GameRenderer implements GLSurfaceView.Renderer {
                 "  float diff = max(dot(N, L), 0.0);\n" +
                 "  vec3 color = vColor * (vec3(0.38) + diff * vec3(1.0, 0.96, 0.86));\n" +
                 "  if (uPattern > 0.5) {\n" +
-                "    vec2 cell = floor(vWorldPos.xz * 1.7);\n" +
-                "    float noise = fract(sin(dot(cell, vec2(12.9898, 78.233))) * 43758.5453);\n" +
-                "    color *= 0.82 + noise * 0.36;\n" +
+                "    vec3 cell = floor(vWorldPos.xyz * (uPattern > 1.5 ? 3.2 : 1.7));\n" +
+                "    float noise = fract(sin(dot(cell, vec3(12.9898, 78.233, 37.719))) * 43758.5453);\n" +
+                "    color *= 0.78 + noise * 0.42;\n" +
+                "    if (uPattern > 1.5) {\n" +
+                "      float stain = fract(sin(dot(floor(vWorldPos.xyz * 1.3), vec3(4.1, 7.3, 9.2))) * 18.0);\n" +
+                "      color *= 0.92 + stain * 0.16;\n" +
+                "    }\n" +
                 "  }\n" +
                 "  float dist = length(uViewPos - vWorldPos);\n" +
                 "  float fogFactor = clamp((dist - uFogNear) / (uFogFar - uFogNear), 0.0, 1.0);\n" +
@@ -549,7 +585,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
             if (!paused && !gameOver && !victory) {
                 updateGame(dt);
             }
-            drawScene();
+            drawScene(dt);
         }
     }
 
@@ -589,30 +625,50 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
     private void updatePlayer(float dt) {
         float input = (float) Math.sqrt(moveForward * moveForward + moveStrafe * moveStrafe);
-        playerMoveAmount = Math.min(1.0f, input);
+        float speed = crouching ? 2.5f : running ? 8.0f : 5.0f;
+        if (aiming) {
+            speed *= 0.65f;
+        }
+        float targetVelX = 0;
+        float targetVelZ = 0;
         if (input > 0.01f) {
-            float speed = crouching ? 2.5f : running ? 8.0f : 5.0f;
-            if (aiming) {
-                speed *= 0.65f;
-            }
             float forwardX = (float) -Math.sin(camYaw);
             float forwardZ = (float) -Math.cos(camYaw);
             float rightX = (float) Math.cos(camYaw);
             float rightZ = (float) -Math.sin(camYaw);
-            float dx = (forwardX * moveForward + rightX * moveStrafe) * speed * dt;
-            float dz = (forwardZ * moveForward + rightZ * moveStrafe) * speed * dt;
-            movePlayer(dx, dz);
+            targetVelX = (forwardX * moveForward + rightX * moveStrafe) * speed;
+            targetVelZ = (forwardZ * moveForward + rightZ * moveStrafe) * speed;
             playerYaw = camYaw;
+        }
+        float acceleration = input > 0.01f ? 24.0f : 18.0f;
+        float maxDelta = acceleration * dt;
+        float diffX = targetVelX - playerVelX;
+        float diffZ = targetVelZ - playerVelZ;
+        float diffLength = (float) Math.sqrt(diffX * diffX + diffZ * diffZ);
+        if (diffLength > maxDelta && diffLength > 0.0001f) {
+            playerVelX += diffX / diffLength * maxDelta;
+            playerVelZ += diffZ / diffLength * maxDelta;
+        } else {
+            playerVelX = targetVelX;
+            playerVelZ = targetVelZ;
+        }
+        float velocity = (float) Math.sqrt(playerVelX * playerVelX + playerVelZ * playerVelZ);
+        playerMoveAmount = clamp(velocity / 8.0f, 0.0f, 1.0f);
+        if (velocity > 0.01f) {
+            movePlayer(playerVelX * dt, playerVelZ * dt);
+            animationPhase += velocity * dt * 2.2f;
         }
         if (!onGround) {
             verticalVelocity -= 9.8f * dt;
             jumpOffset += verticalVelocity * dt;
             if (jumpOffset <= 0) {
+                landingDip = Math.min(0.16f, Math.abs(verticalVelocity) * 0.022f);
                 jumpOffset = 0;
                 verticalVelocity = 0;
                 onGround = true;
             }
         }
+        landingDip = Math.max(0, landingDip - dt * 0.45f);
     }
 
     private void movePlayer(float dx, float dz) {
@@ -621,10 +677,14 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         float nextX = clamp(playerX + dx, -36, 36);
         if (!collides(nextX, playerZ, 0.35f, feet, height)) {
             playerX = nextX;
+        } else {
+            playerVelX = 0;
         }
         float nextZ = clamp(playerZ + dz, -36, 36);
         if (!collides(playerX, nextZ, 0.35f, feet, height)) {
             playerZ = nextZ;
+        } else {
+            playerVelZ = 0;
         }
     }
 
@@ -679,6 +739,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
                 moveZ /= length;
                 enemy.yaw = (float) Math.atan2(-moveX, -moveZ);
                 moveEnemy(enemy, moveX * speed * dt, moveZ * speed * dt);
+                enemy.animationPhase += speed * dt * 2.2f;
                 enemy.moveAmount = 1;
             } else {
                 enemy.moveAmount = 0;
@@ -887,9 +948,9 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         }
     }
 
-    private void drawScene() {
+    private void drawScene(float dt) {
         GLES20.glClear(GLES20.GL_COLOR_BUFFER_BIT | GLES20.GL_DEPTH_BUFFER_BIT);
-        updateCamera();
+        updateCamera(dt);
 
         Matrix.setIdentityM(modelMatrix, 0);
         drawMesh(terrainMesh, 0.38f, 0.48f, 0.25f, 1.0f);
@@ -900,10 +961,10 @@ public class GameRenderer implements GLSurfaceView.Renderer {
                 4.0f, 0.16f, 4.0f, 0, 0.1f, pulse, 0.2f);
 
         for (Obstacle obstacle : obstacles) {
-            float base = terrainHeight(obstacle.x, obstacle.z);
+            float base = terrainHeight(obstacle.x, obstacle.z) + obstacle.yOffset;
             drawCube(obstacle.x, base + obstacle.h / 2, obstacle.z,
                     obstacle.w, obstacle.h, obstacle.d, 0,
-                    obstacle.r, obstacle.g, obstacle.b);
+                    obstacle.r, obstacle.g, obstacle.b, obstacle.pattern);
         }
 
         for (Enemy enemy : enemies) {
@@ -914,12 +975,12 @@ public class GameRenderer implements GLSurfaceView.Renderer {
                         0.3f, 0.08f, 0.08f);
             } else {
                 drawSoldier(enemy.x, enemy.z, terrainHeight(enemy.x, enemy.z),
-                        enemy.yaw, enemy.moveAmount, false);
+                        enemy.yaw, enemy.moveAmount, false, enemy.animationPhase);
             }
         }
 
         if (!firstPerson) {
-            drawSoldier(playerX, playerZ, getPlayerFeetY(), playerYaw, playerMoveAmount, true);
+            drawSoldier(playerX, playerZ, getPlayerFeetY(), playerYaw, playerMoveAmount, true, animationPhase);
         }
 
         for (Bullet bullet : bullets) {
@@ -934,14 +995,14 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         }
     }
 
-    private void updateCamera() {
+    private void updateCamera(float dt) {
         float eyeY = getPlayerEyeY();
         float pitch = camPitch + recoil;
         float cosPitch = (float) Math.cos(pitch);
         float dirX = (float) -Math.sin(camYaw) * cosPitch;
         float dirY = (float) Math.sin(pitch);
         float dirZ = (float) -Math.cos(camYaw) * cosPitch;
-        float bob = playerMoveAmount * (float) Math.sin(time * 10) * 0.035f;
+        float bob = playerMoveAmount * (float) Math.sin(animationPhase * 2.0f) * 0.045f;
         float camX;
         float camY;
         float camZ;
@@ -951,7 +1012,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
         if (firstPerson) {
             camX = playerX;
-            camY = eyeY + bob;
+            camY = eyeY + bob - landingDip;
             camZ = playerZ;
             targetX = camX + dirX * 10;
             targetY = camY + dirY * 10;
@@ -962,7 +1023,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
             float forwardZ = (float) -Math.cos(camYaw);
             camX = playerX - forwardX * distance;
             camZ = playerZ - forwardZ * distance;
-            camY = eyeY + 2.0f + (float) Math.sin(camPitch) * distance * 0.5f + bob;
+            camY = eyeY + 2.0f + (float) Math.sin(camPitch) * distance * 0.5f + bob - landingDip;
             float minimumY = terrainHeight(camX, camZ) + 0.5f;
             if (camY < minimumY) {
                 camY = minimumY;
@@ -972,23 +1033,46 @@ public class GameRenderer implements GLSurfaceView.Renderer {
             targetZ = playerZ + dirZ * 8;
         }
 
-        Matrix.setLookAtM(viewMatrix, 0, camX, camY, camZ,
-                targetX, targetY, targetZ, 0, 1, 0);
-        GLES20.glUniform3f(viewPosHandle, camX, camY, camZ);
-        float fov = aiming ? (currentWeapon == 2 ? 30.0f : 45.0f) : 60.0f;
-        Matrix.perspectiveM(projectionMatrix, 0, fov,
+        float smoothingRate = firstPerson ? 18.0f : 10.0f;
+        float smoothing = cameraInitialized
+                ? 1.0f - (float) Math.exp(-smoothingRate * dt) : 1.0f;
+        smoothCamX += (camX - smoothCamX) * smoothing;
+        smoothCamY += (camY - smoothCamY) * smoothing;
+        smoothCamZ += (camZ - smoothCamZ) * smoothing;
+        smoothTargetX += (targetX - smoothTargetX) * smoothing;
+        smoothTargetY += (targetY - smoothTargetY) * smoothing;
+        smoothTargetZ += (targetZ - smoothTargetZ) * smoothing;
+        cameraInitialized = true;
+        float minimumSmoothY = terrainHeight(smoothCamX, smoothCamZ) + 0.3f;
+        if (smoothCamY < minimumSmoothY) {
+            smoothCamY = minimumSmoothY;
+        }
+
+        Matrix.setLookAtM(viewMatrix, 0, smoothCamX, smoothCamY, smoothCamZ,
+                smoothTargetX, smoothTargetY, smoothTargetZ, 0, 1, 0);
+        GLES20.glUniform3f(viewPosHandle, smoothCamX, smoothCamY, smoothCamZ);
+        float targetFov = aiming ? (currentWeapon == 2 ? 30.0f : 45.0f) : 60.0f;
+        currentFov += (targetFov - currentFov) * (1.0f - (float) Math.exp(-8.0f * dt));
+        Matrix.perspectiveM(projectionMatrix, 0, currentFov,
                 (float) screenWidth / screenHeight, 0.1f, 150.0f);
     }
 
     private void drawSoldier(float x, float z, float baseY, float yaw,
-                             float moveAmount, boolean player) {
+                             float moveAmount, boolean player, float phase) {
         Matrix.setIdentityM(parentMatrix, 0);
         Matrix.translateM(parentMatrix, 0, x, baseY, z);
         Matrix.rotateM(parentMatrix, 0, (float) Math.toDegrees(yaw), 0, 1, 0);
         if (player && crouching) {
             Matrix.scaleM(parentMatrix, 0, 1.0f, 0.75f, 1.0f);
         }
-        float swing = (float) Math.sin(time * 10) * 0.55f * moveAmount;
+        float swing = (float) Math.sin(phase) * 0.65f * moveAmount;
+        float idle = (float) Math.sin(time * 2.0f) * 0.02f;
+        float legSwing = player && !onGround ? 0.35f : swing;
+        float otherLegSwing = player && !onGround ? -0.2f : -swing;
+        float armSwing = player && aiming ? 1.15f : -swing * 0.6f;
+        float otherArmSwing = player && aiming ? 1.15f : swing * 0.6f;
+        float weaponY = player && aiming ? 1.35f : 1.15f;
+        float weaponZ = player && aiming ? -0.65f : -0.45f;
         float bodyR = player ? 0.2f : 0.55f;
         float bodyG = player ? 0.35f : 0.15f;
         float bodyB = player ? 0.18f : 0.12f;
@@ -999,14 +1083,14 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         float helmetG = player ? 0.2f : 0.08f;
         float helmetB = player ? 0.12f : 0.08f;
 
-        drawPart(0, 1.1f, 0, 0, 0.65f, 0.8f, 0.35f, bodyR, bodyG, bodyB);
-        drawPart(0, 1.75f, 0, 0, 0.42f, 0.42f, 0.42f, 0.65f, 0.5f, 0.35f);
-        drawPart(0, 1.95f, 0, 0, 0.48f, 0.16f, 0.48f, helmetR, helmetG, helmetB);
-        drawPart(-0.18f, 0.35f, 0, swing, 0.22f, 0.7f, 0.25f, legsR, legsG, legsB);
-        drawPart(0.18f, 0.35f, 0, -swing, 0.22f, 0.7f, 0.25f, legsR, legsG, legsB);
-        drawPart(-0.45f, 1.15f, 0, -swing * 0.6f, 0.18f, 0.65f, 0.18f, bodyR, bodyG, bodyB);
-        drawPart(0.45f, 1.15f, 0, swing * 0.6f, 0.18f, 0.65f, 0.18f, bodyR, bodyG, bodyB);
-        drawPart(0.35f, 1.15f, -0.45f, 0, 0.12f, 0.12f, 0.8f, 0.08f, 0.08f, 0.08f);
+        drawPart(0, 1.1f + idle, 0, 0, 0.65f, 0.8f, 0.35f, bodyR, bodyG, bodyB);
+        drawPart(0, 1.75f + idle, 0, 0, 0.42f, 0.42f, 0.42f, 0.65f, 0.5f, 0.35f);
+        drawPart(0, 1.95f + idle, 0, 0, 0.48f, 0.16f, 0.48f, helmetR, helmetG, helmetB);
+        drawPart(-0.18f, 0.35f, 0, legSwing, 0.22f, 0.7f, 0.25f, legsR, legsG, legsB);
+        drawPart(0.18f, 0.35f, 0, otherLegSwing, 0.22f, 0.7f, 0.25f, legsR, legsG, legsB);
+        drawPart(-0.45f, 1.15f + idle, 0, armSwing, 0.18f, 0.65f, 0.18f, bodyR, bodyG, bodyB);
+        drawPart(0.45f, 1.15f + idle, 0, otherArmSwing, 0.18f, 0.65f, 0.18f, bodyR, bodyG, bodyB);
+        drawPart(0.35f, weaponY, weaponZ, 0, 0.12f, 0.12f, 0.8f, 0.08f, 0.08f, 0.08f);
     }
 
     private void drawPart(float tx, float ty, float tz, float rotationX,
@@ -1023,13 +1107,18 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
     private void drawCube(float x, float y, float z, float sx, float sy, float sz,
                           float yawDegrees, float r, float g, float b) {
+        drawCube(x, y, z, sx, sy, sz, yawDegrees, r, g, b, 0);
+    }
+
+    private void drawCube(float x, float y, float z, float sx, float sy, float sz,
+                          float yawDegrees, float r, float g, float b, float pattern) {
         Matrix.setIdentityM(modelMatrix, 0);
         Matrix.translateM(modelMatrix, 0, x, y, z);
         if (yawDegrees != 0) {
             Matrix.rotateM(modelMatrix, 0, yawDegrees, 0, 1, 0);
         }
         Matrix.scaleM(modelMatrix, 0, sx, sy, sz);
-        drawMesh(cubeMesh, r, g, b, 0);
+        drawMesh(cubeMesh, r, g, b, pattern);
     }
 
     private void drawSphere(float x, float y, float z, float scale, float r, float g, float b) {
@@ -1065,7 +1154,10 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
     private boolean collides(float x, float z, float radius, float feet, float height) {
         for (Obstacle obstacle : obstacles) {
-            float base = terrainHeight(obstacle.x, obstacle.z);
+            if (!obstacle.solid) {
+                continue;
+            }
+            float base = terrainHeight(obstacle.x, obstacle.z) + obstacle.yOffset;
             if (feet < base + obstacle.h && feet + height > base) {
                 if (x > obstacle.x - obstacle.w / 2 - radius
                         && x < obstacle.x + obstacle.w / 2 + radius
@@ -1080,7 +1172,10 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
     private boolean pointInObstacle(float x, float y, float z) {
         for (Obstacle obstacle : obstacles) {
-            float base = terrainHeight(obstacle.x, obstacle.z);
+            if (!obstacle.solid) {
+                continue;
+            }
+            float base = terrainHeight(obstacle.x, obstacle.z) + obstacle.yOffset;
             if (x > obstacle.x - obstacle.w / 2 && x < obstacle.x + obstacle.w / 2
                     && z > obstacle.z - obstacle.d / 2 && z < obstacle.z + obstacle.d / 2
                     && y > base && y < base + obstacle.h) {
@@ -1104,12 +1199,83 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         obstacles.add(new Obstacle(7, 8, 5, 1.2f, 1.0f, 0.55f, 0.55f, 0.5f));
         obstacles.add(new Obstacle(-7, -8, 5, 1.2f, 1.0f, 0.55f, 0.55f, 0.5f));
         obstacles.add(new Obstacle(7, -8, 5, 1.2f, 1.0f, 0.55f, 0.55f, 0.5f));
-        obstacles.add(new Obstacle(-18, -16, 8, 4.0f, 6.0f, 0.42f, 0.38f, 0.32f));
-        obstacles.add(new Obstacle(18, 16, 8, 4.0f, 6.0f, 0.42f, 0.38f, 0.32f));
-        obstacles.add(new Obstacle(0, -20, 3, 6.0f, 3.0f, 0.35f, 0.35f, 0.38f));
+        createAbandonedBuilding(-18, -16, 10, 8, 4.0f);
+        createAbandonedBuilding(18, 16, 10, 8, 4.0f);
+        createWatchtower(0, -20);
         obstacles.add(new Obstacle(-20, 18, 1.5f, 1.5f, 1.5f, 0.45f, 0.35f, 0.2f));
         obstacles.add(new Obstacle(20, -18, 1.5f, 1.5f, 1.5f, 0.45f, 0.35f, 0.2f));
         obstacles.add(new Obstacle(0, 4, 1.5f, 1.5f, 1.5f, 0.45f, 0.35f, 0.2f));
+    }
+
+    private void createAbandonedBuilding(float cx, float cz, float width, float depth, float height) {
+        float thickness = 0.3f;
+        float doorWidth = 2.2f;
+        float doorHeight = 2.5f;
+        float windowWidth = 1.4f;
+        float r = 0.48f;
+        float g = 0.46f;
+        float b = 0.42f;
+        float frontZ = cz + depth / 2;
+        float backZ = cz - depth / 2;
+        float leftX = cx - width / 2;
+        float rightX = cx + width / 2;
+        float frontSegment = (width - doorWidth) / 2;
+        float leftCenter = cx - doorWidth / 2 - frontSegment / 2;
+        float rightCenter = cx + doorWidth / 2 + frontSegment / 2;
+        obstacles.add(new Obstacle(leftCenter, frontZ, 0, frontSegment, height, thickness, r, g, b, 2, true));
+        obstacles.add(new Obstacle(rightCenter, frontZ, 0, frontSegment, height, thickness, r, g, b, 2, true));
+        obstacles.add(new Obstacle(cx, frontZ, doorHeight, doorWidth, height - doorHeight, thickness, r, g, b, 2, true));
+        obstacles.add(new Obstacle(cx, backZ, 0, width, 1.0f, thickness, r, g, b, 2, true));
+        obstacles.add(new Obstacle(cx, backZ, 2.2f, width, height - 2.2f, thickness, r, g, b, 2, true));
+        float backSegment = (width - 2 * windowWidth) / 3;
+        for (int i = 0; i < 3; i++) {
+            float centerX = leftX + backSegment / 2 + i * (backSegment + windowWidth);
+            obstacles.add(new Obstacle(centerX, backZ, 1.0f, backSegment, 1.2f, thickness, r, g, b, 2, true));
+        }
+        float sideSegment = (depth - windowWidth) / 2;
+        for (int side = 0; side < 2; side++) {
+            float wallX = side == 0 ? leftX : rightX;
+            obstacles.add(new Obstacle(wallX, cz, 0, thickness, 1.0f, depth, r, g, b, 2, true));
+            obstacles.add(new Obstacle(wallX, cz, 2.2f, thickness, height - 2.2f, depth, r, g, b, 2, true));
+            for (int i = 0; i < 2; i++) {
+                float centerZ = cz - depth / 2 + sideSegment / 2 + i * (sideSegment + windowWidth);
+                obstacles.add(new Obstacle(wallX, centerZ, 1.0f, thickness, 1.2f, sideSegment, r, g, b, 2, true));
+            }
+        }
+        obstacles.add(new Obstacle(cx - width * 0.25f, cz, height,
+                width * 0.45f, 0.2f, depth, 0.38f, 0.36f, 0.33f, 2, true));
+        obstacles.add(new Obstacle(cx + width * 0.25f, cz - depth * 0.25f, height,
+                width * 0.45f, 0.2f, depth * 0.5f, 0.38f, 0.36f, 0.33f, 2, true));
+        obstacles.add(new Obstacle(cx, cz, 0.02f, width - 0.6f, 0.04f, depth - 0.6f,
+                0.25f, 0.24f, 0.22f, 2, false));
+        for (int i = 0; i < 14; i++) {
+            float rubbleX = cx + (random.nextFloat() - 0.5f) * (width + 4);
+            float rubbleZ = cz + (random.nextFloat() - 0.5f) * (depth + 4);
+            float size = 0.2f + random.nextFloat() * 0.45f;
+            obstacles.add(new Obstacle(rubbleX, rubbleZ, 0, size, size * 0.6f, size,
+                    0.35f, 0.32f, 0.28f, 2, false));
+        }
+        obstacles.add(new Obstacle(cx, cz, height - 0.15f, width - 1.0f, 0.15f, 0.18f,
+                0.2f, 0.18f, 0.16f, 2, false));
+    }
+
+    private void createWatchtower(float x, float z) {
+        float leg = 0.35f;
+        float height = 5.0f;
+        float r = 0.32f;
+        float g = 0.32f;
+        float b = 0.34f;
+        for (int ix = -1; ix <= 1; ix += 2) {
+            for (int iz = -1; iz <= 1; iz += 2) {
+                obstacles.add(new Obstacle(x + ix * 1.2f, z + iz * 1.2f, 0,
+                        leg, height, leg, r, g, b, 2, true));
+                obstacles.add(new Obstacle(x + ix * 1.2f, z + iz * 1.2f, height,
+                        leg, 2.0f, leg, r, g, b, 2, true));
+            }
+        }
+        obstacles.add(new Obstacle(x, z, height, 3.0f, 0.25f, 3.0f, r, g, b, 2, true));
+        obstacles.add(new Obstacle(x, z, height + 2.0f, 3.4f, 0.2f, 3.4f,
+                0.25f, 0.25f, 0.27f, 2, true));
     }
 
     private void initEnemies() {
