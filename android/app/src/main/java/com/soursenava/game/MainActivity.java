@@ -42,7 +42,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
-        renderer = new GameRenderer();
+        renderer = new GameRenderer(this);
         audio = new GameAudio(this);
         renderer.setEventListener(new GameRenderer.GameEventListener() {
             @Override

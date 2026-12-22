@@ -1,7 +1,11 @@
 package com.soursenava.game;
 
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.opengl.GLES20;
 import android.opengl.GLSurfaceView;
+import android.opengl.GLUtils;
 import android.opengl.Matrix;
 import android.util.Log;
 
@@ -143,6 +147,7 @@ public class GameRenderer implements GLSurfaceView.Renderer {
 
     private final Object gameLock = new Object();
     private final Random random = new Random();
+    private final Context context;
     private final float[] projectionMatrix = new float[16];
     private final float[] viewMatrix = new float[16];
     private final float[] modelMatrix = new float[16];
@@ -170,6 +175,9 @@ public class GameRenderer implements GLSurfaceView.Renderer {
     private int fogNearHandle;
     private int fogFarHandle;
     private int patternHandle;
+    private int textureHandle;
+    private int hasTextureHandle;
+    private int concreteTexture;
 
     private float camYaw;
     private float camPitch = 0.12f;
@@ -221,7 +229,8 @@ public class GameRenderer implements GLSurfaceView.Renderer {
     private int screenHeight = 1;
     private GameEventListener eventListener;
 
-    public GameRenderer() {
+    public GameRenderer(Context context) {
+        this.context = context.getApplicationContext();
         cubeMesh = Mesh.createCube();
         sphereMesh = Mesh.createSphere(6, 12);
         terrainMesh = createTerrainMesh();
@@ -513,20 +522,31 @@ public class GameRenderer implements GLSurfaceView.Renderer {
                 "uniform float uFogNear;\n" +
                 "uniform float uFogFar;\n" +
                 "uniform float uPattern;\n" +
+                "uniform sampler2D uTexture;\n" +
+                "uniform float uHasTexture;\n" +
                 "void main() {\n" +
                 "  vec3 N = normalize(vNormal);\n" +
                 "  vec3 L = normalize(uLightDir);\n" +
                 "  float diff = max(dot(N, L), 0.0);\n" +
-                "  vec3 color = vColor * (vec3(0.38) + diff * vec3(1.0, 0.96, 0.86));\n" +
-                "  if (uPattern > 0.5) {\n" +
+                "  vec3 baseColor = vColor;\n" +
+                "  if (uPattern > 1.5 && uHasTexture > 0.5) {\n" +
+                "    vec3 blend = abs(N);\n" +
+                "    blend /= (blend.x + blend.y + blend.z);\n" +
+                "    vec3 tx = texture2D(uTexture, vWorldPos.zy * 0.35).rgb;\n" +
+                "    vec3 ty = texture2D(uTexture, vWorldPos.xz * 0.35).rgb;\n" +
+                "    vec3 tz = texture2D(uTexture, vWorldPos.xy * 0.35).rgb;\n" +
+                "    vec3 texColor = tx * blend.x + ty * blend.y + tz * blend.z;\n" +
+                "    baseColor = texColor * (0.55 + vColor * 0.9);\n" +
+                "  } else if (uPattern > 0.5) {\n" +
                 "    vec3 cell = floor(vWorldPos.xyz * (uPattern > 1.5 ? 3.2 : 1.7));\n" +
                 "    float noise = fract(sin(dot(cell, vec3(12.9898, 78.233, 37.719))) * 43758.5453);\n" +
-                "    color *= 0.78 + noise * 0.42;\n" +
+                "    baseColor *= 0.78 + noise * 0.42;\n" +
                 "    if (uPattern > 1.5) {\n" +
                 "      float stain = fract(sin(dot(floor(vWorldPos.xyz * 1.3), vec3(4.1, 7.3, 9.2))) * 18.0);\n" +
-                "      color *= 0.92 + stain * 0.16;\n" +
+                "      baseColor *= 0.92 + stain * 0.16;\n" +
                 "    }\n" +
                 "  }\n" +
+                "  vec3 color = baseColor * (vec3(0.38) + diff * vec3(1.0, 0.96, 0.86));\n" +
                 "  float dist = length(uViewPos - vWorldPos);\n" +
                 "  float fogFactor = clamp((dist - uFogNear) / (uFogFar - uFogNear), 0.0, 1.0);\n" +
                 "  color = mix(color, uFogColor, fogFactor);\n" +
@@ -558,8 +578,15 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         fogNearHandle = GLES20.glGetUniformLocation(program, "uFogNear");
         fogFarHandle = GLES20.glGetUniformLocation(program, "uFogFar");
         patternHandle = GLES20.glGetUniformLocation(program, "uPattern");
+        textureHandle = GLES20.glGetUniformLocation(program, "uTexture");
+        hasTextureHandle = GLES20.glGetUniformLocation(program, "uHasTexture");
 
         GLES20.glUseProgram(program);
+        concreteTexture = loadTexture(R.raw.concrete_wall);
+        GLES20.glActiveTexture(GLES20.GL_TEXTURE0);
+        GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, concreteTexture);
+        GLES20.glUniform1i(textureHandle, 0);
+        GLES20.glUniform1f(hasTextureHandle, concreteTexture != 0 ? 1.0f : 0.0f);
         GLES20.glUniform3f(lightDirHandle, 0.45f, 0.8f, 0.35f);
         GLES20.glUniform3f(fogColorHandle, 0.53f, 0.72f, 0.86f);
         GLES20.glUniform1f(fogNearHandle, 28.0f);
@@ -1346,6 +1373,37 @@ public class GameRenderer implements GLSurfaceView.Renderer {
         return (float) (Math.sin(x * 0.1f) * Math.cos(z * 0.08f) * 2.0f
                 + Math.sin(x * 0.04f + z * 0.05f) * 1.5f
                 + Math.cos(x * 0.2f) * Math.sin(z * 0.15f) * 0.5f);
+    }
+
+    private int loadTexture(int resourceId) {
+        Bitmap bitmap = null;
+        try {
+            bitmap = BitmapFactory.decodeResource(context.getResources(), resourceId);
+            if (bitmap == null) {
+                return 0;
+            }
+            int[] textures = new int[1];
+            GLES20.glGenTextures(1, textures, 0);
+            GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, textures[0]);
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MIN_FILTER,
+                    GLES20.GL_LINEAR_MIPMAP_LINEAR);
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MAG_FILTER,
+                    GLES20.GL_LINEAR);
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_WRAP_S,
+                    GLES20.GL_REPEAT);
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_WRAP_T,
+                    GLES20.GL_REPEAT);
+            GLUtils.texImage2D(GLES20.GL_TEXTURE_2D, 0, bitmap, 0);
+            GLES20.glGenerateMipmap(GLES20.GL_TEXTURE_2D);
+            return textures[0];
+        } catch (Exception e) {
+            Log.e(TAG, "Texture load failed", e);
+            return 0;
+        } finally {
+            if (bitmap != null) {
+                bitmap.recycle();
+            }
+        }
     }
 
     private int compileShader(int type, String source) {

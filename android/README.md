@@ -5,6 +5,7 @@ Native Android OpenGL ES 2.0 prototype.
 ## Included
 - Terrain, lighting, fog, obstacles, and collision
 - Abandoned buildings with doors, windows, partial roofs, floors, and rubble
+- CC0 concrete texture with triplanar mapping and procedural fallback
 - Smooth acceleration, deceleration, camera smoothing, and speed-based animation
 - Third-person and first-person cameras with smooth FOV transitions
 - Virtual joystick and multi-touch buttons
