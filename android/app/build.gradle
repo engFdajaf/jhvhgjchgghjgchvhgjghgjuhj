@@ -5,7 +5,7 @@ plugins {
 android {
     namespace 'com.soursenava.game'
     compileSdk 34
-    
+
     defaultConfig {
         applicationId "com.soursenava.game"
         minSdk 24
@@ -13,13 +13,13 @@ android {
         versionCode 2
         versionName "0.2.0"
     }
-    
+
     buildTypes {
         release {
             minifyEnabled false
         }
     }
-    
+
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
